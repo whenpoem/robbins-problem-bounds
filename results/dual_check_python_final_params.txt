@@ -1,0 +1,1 @@
+python check: T=3.5 dt=0.02 theta0=2.3 theta1=0.95 slope=0.0 Htop=30.0 paths=800: LB 2.2974 +- 0.0039   M_T -1.092 +- 1.261

@@ -1,0 +1,12 @@
+Finite-n martingale-dual lower bound (independent implementation)
+b=1.9469  A=2.331819  numba threads=4
+TEST G_k vs scipy.quad (400 random configs): worst abs error = 2.842e-13  [info n,k,c,th0,th1,x*,G,quad: (1000, 998, 997, 2.3318190411349997, 1.0, 0.5174850312237813, -135.14062609880375, -135.14062609880403)]
+TEST W (relaxed DP vs MC): n=40 m=30  w_{m+1}=6.909501  MC=6.917065 +- 0.010252  z=0.74
+TEST W (relaxed DP vs MC): n=60 m=55  w_{m+1}=11.345381  MC=11.325811 +- 0.024251  z=-0.81
+TEST W (relaxed DP vs MC): n=200 m=190  w_{m+1}=31.322493  MC=31.257842 +- 0.061220  z=-1.06
+TEST W DP vs quad recursion: max abs diff = 1.776e-15
+(a) n=200 m=196 paths=20000 theta0=2.30000 theta1=0.950 | bound=1.77917 +- 0.01549 | mean M_m=-0.51087 +- 0.25532 | frac terminal=0.0668 | time=4.9s | upper=2.2949
+(b) n=1000 m=982 paths=10000 theta0=2.30000 theta1=0.950 | bound=2.23430 +- 0.00567 | mean M_m=0.15183 +- 0.53903 | frac terminal=0.0162 | time=39.7s | upper=2.2949
+(c) n=3000 m=2945 paths=2000 theta0=2.30000 theta1=0.950 | bound=2.29627 +- 0.00087 | mean M_m=1.87794 +- 1.22035 | frac terminal=0.0005 | time=65.4s | upper=2.3051   (upper value for n=3000 taken as the n=5000 value 2.3051, by monotonicity)
+(b2) n=1000 m=982 paths=10000 theta0=2.33182 theta1=1.000 | bound=2.06035 +- 0.01524 | mean M_m=0.15292 +- 0.58016 | frac terminal=0.0338 | time=52.0s | upper=2.2949
+done

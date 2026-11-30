@@ -1,0 +1,6 @@
+pi_1 rule, control-variate estimate A(b) + E[L_rule - L_memoryless]
+columns: setting | cv_estimate | cv_se | raw_estimate | raw_se | tail_fraction | overflow_paths
+b=1.9469 H=6 T=3 (main, fresh seed) | 2.307608 | 0.000042 | 2.307631 | 0.000070 | 3.297e-03 | 0   (565s, 1.0e+09 paths)
+b=1.9469 H=8 T=3 | 2.307403 | 0.000094 | 2.307507 | 0.000157 | 3.300e-03 | 0   (192s, 2.0e+08 paths)
+b=1.9469 H=10 T=3 | 2.307406 | 0.000094 | 2.307443 | 0.000157 | 3.294e-03 | 0   (307s, 2.0e+08 paths)
+b=1.9469 H=6 T=4 | 2.307354 | 0.000103 | 2.307490 | 0.000156 | 4.716e-04 | 0   (152s, 3.0e+08 paths)

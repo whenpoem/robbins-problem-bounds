@@ -1,0 +1,53 @@
+batches: 40, paths: 4096000, bad paths: 0
+parameters: {'b': 1.9469, 'theta0': 2.36, 'theta1': 0.95, 'H': 8.0, 'T': 4.0, 'dt': 0.005, 'lam': 0.5, 'Htop': 30.0, 'grids': {'S1': 10.0, 'S3': 14.0}, 'chosen_on': 'pilot seeds 5401 (one-factor scan, round 13) and 5402 (combined settings, round 14); theta0 = 2.36 lies in the flat region 2.34-2.40 found on seed 5402; written 2026-11-29 15:35 before any final v2 batch was run'}
+grand mean of path values: 2.30107
+standard error: pooled 0.00004, between batches 0.00005; used 0.00005
+mean - 3 SE = 2.30093, mean - 4 SE = 2.30088
+batch-t one-sided lower bounds (df 39): 99%: 2.30096, 99.9%: 2.30092, 99.99%: 2.30088
+batch bootstrap percentile lower bounds (200000 resamples): 99%: 2.30096, 99.9%: 2.30093, 99.99%: 2.30090
+dispersion check: chi2 = 44.948 on 39 df, p = 0.2368 (within-batch variance 0.00743)
+martingale check, mean of M_T: -0.02962 (se 0.02862)
+mean fraction of paths with infimum at the terminal term: 0.0003
+mean frac_level (levels 1, 2, 3): 0.9995, 0.0002, 0.0003
+overall min path value: -0.7934, overall max: 5.3204
+mean per-batch skewness: -0.4326
+  batch   0 seed 9000011: mean 2.30144, sd 0.0856, n 102400, min -0.1038, max 4.2519, 247s
+  batch   1 seed 9001020: mean 2.30095, sd 0.0859, n 102400, min -0.1379, max 4.3006, 400s
+  batch   2 seed 9002029: mean 2.30111, sd 0.0857, n 102400, min -0.0199, max 4.2993, 392s
+  batch   3 seed 9003038: mean 2.30085, sd 0.0858, n 102400, min -0.2928, max 4.3955, 256s
+  batch   4 seed 9004047: mean 2.30131, sd 0.0864, n 102400, min 0.4201, max 4.8688, 160s
+  batch   5 seed 9005056: mean 2.30106, sd 0.0865, n 102400, min -0.1448, max 5.0288, 152s
+  batch   6 seed 9006065: mean 2.30127, sd 0.0855, n 102400, min 0.3232, max 4.4542, 157s
+  batch   7 seed 9007074: mean 2.30137, sd 0.0857, n 102400, min 0.8408, max 4.6203, 141s
+  batch   8 seed 9008083: mean 2.30134, sd 0.0860, n 102400, min 0.7062, max 4.2992, 135s
+  batch   9 seed 9009092: mean 2.30127, sd 0.0852, n 102400, min 0.5891, max 4.2419, 146s
+  batch  10 seed 9010101: mean 2.30128, sd 0.0881, n 102400, min 0.3444, max 4.7107, 145s
+  batch  11 seed 9011110: mean 2.30137, sd 0.0876, n 102400, min -0.1865, max 4.7039, 136s
+  batch  12 seed 9012119: mean 2.30069, sd 0.0856, n 102400, min 0.1607, max 4.1388, 144s
+  batch  13 seed 9013128: mean 2.30098, sd 0.0874, n 102400, min 0.3624, max 4.8902, 138s
+  batch  14 seed 9014137: mean 2.30122, sd 0.0863, n 102400, min 0.6955, max 5.0808, 184s
+  batch  15 seed 9015146: mean 2.30141, sd 0.0847, n 102400, min 0.4278, max 4.0431, 166s
+  batch  16 seed 9016155: mean 2.30151, sd 0.0850, n 102400, min 0.3294, max 5.3204, 135s
+  batch  17 seed 9017164: mean 2.30089, sd 0.0868, n 102400, min 0.4185, max 5.0876, 139s
+  batch  18 seed 9018173: mean 2.30076, sd 0.0857, n 102400, min 0.9320, max 4.0420, 139s
+  batch  19 seed 9019182: mean 2.30101, sd 0.0883, n 102400, min -0.3487, max 4.5033, 140s
+  batch  20 seed 9020191: mean 2.30107, sd 0.0872, n 102400, min -0.1416, max 5.0559, 139s
+  batch  21 seed 9021200: mean 2.30135, sd 0.0853, n 102400, min 0.4528, max 4.5528, 140s
+  batch  22 seed 9022209: mean 2.30069, sd 0.0863, n 102400, min 0.2150, max 4.7438, 156s
+  batch  23 seed 9023218: mean 2.30132, sd 0.0854, n 102400, min -0.7934, max 4.9846, 165s
+  batch  24 seed 9024227: mean 2.30063, sd 0.0863, n 102400, min -0.2913, max 4.6211, 134s
+  batch  25 seed 9025236: mean 2.30123, sd 0.0873, n 102400, min 0.6883, max 4.4023, 190s
+  batch  26 seed 9026245: mean 2.30091, sd 0.0857, n 102400, min -0.4198, max 4.3454, 150s
+  batch  27 seed 9027254: mean 2.30090, sd 0.0849, n 102400, min 0.3762, max 4.2048, 146s
+  batch  28 seed 9028263: mean 2.30098, sd 0.0868, n 102400, min 0.4126, max 4.3082, 182s
+  batch  29 seed 9029272: mean 2.30068, sd 0.0867, n 102400, min 0.4481, max 4.2496, 150s
+  batch  30 seed 9030281: mean 2.30076, sd 0.0871, n 102400, min -0.5356, max 4.2637, 209s
+  batch  31 seed 9031290: mean 2.30077, sd 0.0877, n 102400, min -0.1698, max 4.3777, 198s
+  batch  32 seed 9032299: mean 2.30138, sd 0.0863, n 102400, min 0.7165, max 4.6191, 200s
+  batch  33 seed 9033308: mean 2.30060, sd 0.0861, n 102400, min 0.2323, max 4.5765, 201s
+  batch  34 seed 9034317: mean 2.30039, sd 0.0870, n 102400, min 0.7166, max 4.7579, 207s
+  batch  35 seed 9035326: mean 2.30102, sd 0.0839, n 102400, min 0.5598, max 4.2897, 157s
+  batch  36 seed 9036335: mean 2.30116, sd 0.0849, n 102400, min -0.1472, max 4.2553, 137s
+  batch  37 seed 9037344: mean 2.30108, sd 0.0867, n 102400, min 0.5252, max 4.2811, 140s
+  batch  38 seed 9038353: mean 2.30103, sd 0.0864, n 102400, min -0.0958, max 4.5865, 136s
+  batch  39 seed 9039362: mean 2.30164, sd 0.0854, n 102400, min -0.2290, max 4.7227, 135s

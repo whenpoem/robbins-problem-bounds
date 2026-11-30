@@ -1,0 +1,3 @@
+{"b": 1.9469, "theta0": 2.36, "theta1": 0.95, "H": 8.0, "T": 4.0, "dt": 0.005, "lam": 0.5, "Htop": 30.0,
+ "grids": {"S1": 10.0, "S3": 14.0},
+ "chosen_on": "pilot seeds 5401 (one-factor scan, round 13) and 5402 (combined settings, round 14); theta0 = 2.36 lies in the flat region 2.34-2.40 found on seed 5402; written 2026-11-29 15:35 before any final v2 batch was run"}

@@ -1,0 +1,28 @@
+batches: 20, paths: 1996800, bad paths: 0
+parameters: {'b': 1.9469, 'theta0': 2.3, 'theta1': 0.95, 'slope': 0.0, 'H': 6.0, 'T': 3.5, 'dt': 0.01, 'S': 10.0, 'hW': 0.01, 'margin': 0.0001, 'Htop': 30.0, 'chosen_on': 'pilot seeds 2024-2027 (scans 1-5), fixed before any final batch was run, 2026-11-29 04:25'}
+mean of path infima: 2.29799
+standard error: pooled 0.00006, between batches 0.00009; used 0.00009
+one-sided Monte Carlo lower confidence bounds: mean - 3 se = 2.29772, mean - 4 se = 2.29763
+smallest path value: -1.5143; 0.1% quantile range over batches: 1.8131 .. 1.8631
+martingale check, mean of M_T: +0.0028 (se 0.0245)
+fraction of infima at the terminal term: 0.0010
+  batch  0 seed 7000003: 2.29839 (sd 0.092, n 99840, min 0.320, 356s)
+  batch  1 seed 7001012: 2.29730 (sd 0.090, n 99840, min -0.182, 375s)
+  batch 10 seed 7010093: 2.29822 (sd 0.091, n 99840, min -0.582, 138s)
+  batch 11 seed 7011102: 2.29759 (sd 0.090, n 99840, min 0.214, 140s)
+  batch 12 seed 7012111: 2.29758 (sd 0.091, n 99840, min 0.239, 132s)
+  batch 13 seed 7013120: 2.29787 (sd 0.091, n 99840, min 0.238, 139s)
+  batch 14 seed 7014129: 2.29815 (sd 0.089, n 99840, min 0.700, 142s)
+  batch 15 seed 7015138: 2.29787 (sd 0.088, n 99840, min 0.140, 147s)
+  batch 16 seed 7016147: 2.29850 (sd 0.092, n 99840, min -1.514, 142s)
+  batch 17 seed 7017156: 2.29847 (sd 0.089, n 99840, min 0.593, 144s)
+  batch 18 seed 7018165: 2.29815 (sd 0.091, n 99840, min 0.374, 135s)
+  batch 19 seed 7019174: 2.29845 (sd 0.091, n 99840, min 0.653, 134s)
+  batch  2 seed 7002021: 2.29728 (sd 0.088, n 99840, min 0.748, 388s)
+  batch  3 seed 7003030: 2.29837 (sd 0.091, n 99840, min 0.336, 394s)
+  batch  4 seed 7004039: 2.29761 (sd 0.091, n 99840, min -0.243, 373s)
+  batch  5 seed 7005048: 2.29763 (sd 0.090, n 99840, min 0.463, 155s)
+  batch  6 seed 7006057: 2.29815 (sd 0.088, n 99840, min 0.152, 230s)
+  batch  7 seed 7007066: 2.29845 (sd 0.091, n 99840, min 0.109, 146s)
+  batch  8 seed 7008075: 2.29817 (sd 0.094, n 99840, min -0.673, 157s)
+  batch  9 seed 7009084: 2.29760 (sd 0.092, n 99840, min -0.280, 137s)

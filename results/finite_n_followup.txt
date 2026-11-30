@@ -1,0 +1,2 @@
+n=3000, 4e6 samples (seed 77003): memoryless 2.3299 +- 0.0020, pi_1 2.3034 +- 0.0018, difference -0.0265 +- 0.0014  (227s)
+finite-n dual, n=3000 m=2945 paths=20000 theta0=2.30 theta1=0.95 (seed 23456): bound 2.29953 +- 0.00041, mean M_m -0.093 +- 0.396, terminal fraction 0.0004  (292s)
